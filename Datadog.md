@@ -13,9 +13,11 @@
 이 챕터를 진행하기 위해서는 **Nginx 설치** 가 선결되어야 합니다.
 해당 절차는 전적으로 datadog nginx 설치 튜토리얼에 따라야 하며, 해당 과정에서 `2022-09-15` 의 nginx 의 폴더구조와 상이한 점이 있습니다.
 
-#### /etc/nginx/conf.d/default.conf
+#### step 1. 설명
 
-Datadog 공식 문서에서는 해당 경로에 **서버 블록** 이라는 것이 있다고 나옵니다.
+Datadog 공식 문서에서는 아래 경로에 **서버 블록** 이라는 것이 있다고 나옵니다.
+
+- `/etc/nginx/conf.d/default.conf`
 
 하지만 저희가 설정한 Nginx 에서는 해당 경로가 텅 비어있는 상태입니다.
 따라서 해당 부분을 ***[Nginx 공식 문서](https://docs.nginx.com/nginx/admin-guide/basic-functionality/managing-configuration-files/)*** 에서 찾아본 결과 다음과 같은 구문을 발견했습니다.
